@@ -10,3 +10,7 @@ A small demonstration repository to set up Github's recommended health files and
 
 ## Why??
 A professional github setup to use for your own projects.
+
+## Status
+
+This repo is now fully setup with community health files and branch protection
